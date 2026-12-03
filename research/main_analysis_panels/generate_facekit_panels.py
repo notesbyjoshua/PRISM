@@ -45,7 +45,7 @@ CAPTION_B = (
     'five syndromes selected for Panel A. Fill shows signed Hedges’ g (GMDB syndrome minus same-category FairFace reference), '
     'with a common symmetric −2 to +2 scale; effects outside that range saturate visually without changing stored values. '
     'Dots indicate original global q < 0.05 across all 9,600 primary tests; nonsignificant cells remain visible. Gray indicates '
-    'unsupported or undefined effects and is never imputed as zero. Group lines separate syndromes, and n denotes patients. '
+    'unsupported or undefined effects and is never imputed as zero. Group lines separate syndromes. '
     'The 15 displayed measurements are a fixed subset of 120 and were not chosen by q-values. Distances, separations and polygon '
     'areas are normalized 2D image measurements, not physical millimeters, hair density or clinical diagnoses. Correlated metrics, '
     'sample sizes and GMDB/FairFace acquisition differences limit interpretation. Categories are recorded dataset labels, '
@@ -58,7 +58,7 @@ def readable(key):
     if name == 'WILLIAMS-BEUREN SYNDROME':
         return 'Williams–Beuren syndrome'
     if name == 'Hyperphosphatasia with mental retardation syndrome':
-        return 'Hyperphosphatasia–intellectual\ndisability syndrome'
+        return 'Mabry syndrome'
     return name
 
 
@@ -125,7 +125,8 @@ def save(fig, output, name):
         if box.x0 < -.5 or box.y0 < -.5 or box.x1 > fig.bbox.x1+.5 or box.y1 > fig.bbox.y1+.5:
             raise ValueError('Clipped figure text: ' + text.get_text())
     for extension in ['png','pdf','svg']:
-        fig.savefig(output / (name+'.'+extension), dpi=300, facecolor='white')
+        dpi = 600 if name == 'panel_B_five_syndromes_heatmap' else 300
+        fig.savefig(output / (name+'.'+extension), dpi=dpi, facecolor='white')
     plt.close(fig)
 
 
@@ -193,15 +194,16 @@ def panel_b(primary, cells, selected, output):
     ax.set_ylim(len(rows)-.5,-.5)
     dots = values.loc[values.significance_dot]
     ax.scatter(dots.display_column,dots.display_row,s=15,c='black',edgecolors='white',linewidths=.45)
-    ax.set_xticks(range(15),LABELS,rotation=58,ha='right',fontsize=9)
-    ax.set_yticks(range(len(rows)),[f'{r} · n = {n}' for d,r,n in rows],fontsize=9)
-    ax.tick_params(length=0,pad=6)
-    ax.set_title('B   Five syndromes × 15 prespecified measurements',fontsize=12,pad=15,loc='left')
+    ax.set_xticks(range(15),LABELS,rotation=58,ha='right',fontsize=9,fontweight='bold')
+    ax.set_yticks(range(len(rows)),[r for d,r,n in rows],fontsize=9,fontweight='bold')
+    ax.tick_params(length=0,pad=6,width=1.2)
+    for spine in ax.spines.values():
+        spine.set_linewidth(1.4)
     start = 0
     for syndrome in selected.disease:
         count = sum(d==syndrome for d,r,n in rows)
         ax.text(-.19, (start+(count-1)/2), readable(syndrome), transform=ax.get_yaxis_transform(),
-                ha='right',va='center',fontsize=10)
+                ha='right',va='center',fontsize=10,fontweight='bold')
         if start:
             ax.axhline(start-.5,color='#222222',linewidth=1.3)
         start += count
@@ -212,9 +214,11 @@ def panel_b(primary, cells, selected, output):
     bar_ax = fig.add_axes([.89,.37,.018,.40])
     bar = fig.colorbar(im,cax=bar_ax,extend='both',ticks=[-2,-1,0,1,2])
     bar.solids.set_rasterized(False)
-    bar.set_label('Hedges’ g (GMDB − FairFace)',fontsize=10,labelpad=9)
-    fig.text(.89,.28,'● Original\nglobal q < 0.05',fontsize=9)
-    fig.text(.89,.19,'Gray: unsupported\nor undefined',fontsize=8.5)
+    bar.set_label('Hedges’ g (GMDB − FairFace)',fontsize=10,fontweight='bold',labelpad=9)
+    bar.ax.tick_params(labelsize=9,width=1.2)
+    for label in bar.ax.get_yticklabels():
+        label.set_fontweight('bold')
+    fig.text(.89,.28,'● Statistically\nsignificant',fontsize=9,fontweight='bold')
     fig.text(.325,.025,'Normalized 2D metrics; category labels are recorded, not verified ancestry.\n'
              'Color saturation beyond ±2 preserves the original numerical effects.',fontsize=9)
     values.to_csv(output/'PRIVATE_panel_B_heatmap_values.csv',index=False)
@@ -253,6 +257,7 @@ def main(args):
                 'script_sha256':common.sha(Path(__file__)),'last_command_panel':args.panel,
                 'deviations':['Referenced attached starter script was absent; implemented specification directly'],
                 'protected_files_unchanged':True,'real_outputs_private':True,
+                'panel_B_png_dpi':600,
                 'output_sha256':{p.name:common.sha(p) for p in output.iterdir() if p.is_file() and p.name!='run_manifest.json'}}
     common.write_json(old_path,manifest)
     print(selected[['selection_rank','disease','total_eligible_patients','eligible_categories']].to_string(index=False))
