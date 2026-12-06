@@ -1,0 +1,198 @@
+{
+  "baseline": "PRISM_RACE_STRATIFIED_20261115",
+  "cases": 736,
+  "features": 120,
+  "original_bh_demographic_discoveries": 982,
+  "original_by_demographic_discoveries": 249,
+  "original_unique_bh_discoveries": 891,
+  "original_unique_by_discoveries": 226,
+  "primary": {
+    "all": {
+      "bh_overlap": {
+        "both": 812,
+        "combined_only": 148,
+        "neither": 7001,
+        "original_only": 79
+      },
+      "bh_q_lt_005": 960,
+      "by_overlap": {
+        "both": 208,
+        "combined_only": 91,
+        "neither": 7723,
+        "original_only": 18
+      },
+      "by_q_lt_005": 299,
+      "direction_patterns": {
+        "all_negative": 356,
+        "all_positive": 418,
+        "mixed_signs": 426,
+        "single_group": 6840
+      },
+      "raw_p_lt_005": 2176,
+      "syndromes": 67,
+      "tests": 8040
+    },
+    "multi_group": {
+      "bh_overlap": {
+        "both": 226,
+        "combined_only": 95,
+        "neither": 800,
+        "original_only": 79
+      },
+      "bh_q_lt_005": 321,
+      "by_overlap": {
+        "both": 86,
+        "combined_only": 71,
+        "neither": 1025,
+        "original_only": 18
+      },
+      "by_q_lt_005": 157,
+      "direction_patterns": {
+        "all_negative": 356,
+        "all_positive": 418,
+        "mixed_signs": 426
+      },
+      "raw_p_lt_005": 504,
+      "syndromes": 10,
+      "tests": 1200
+    },
+    "single_group": {
+      "bh_overlap": {
+        "both": 586,
+        "combined_only": 53,
+        "neither": 6201,
+        "original_only": 0
+      },
+      "bh_q_lt_005": 639,
+      "by_overlap": {
+        "both": 122,
+        "combined_only": 20,
+        "neither": 6698,
+        "original_only": 0
+      },
+      "by_q_lt_005": 142,
+      "direction_patterns": {
+        "single_group": 6840
+      },
+      "raw_p_lt_005": 1672,
+      "syndromes": 57,
+      "tests": 6840
+    },
+    "unsupported": {
+      "bh_overlap": {
+        "both": 0,
+        "combined_only": 0,
+        "neither": 0,
+        "original_only": 0
+      },
+      "bh_q_lt_005": 0,
+      "by_overlap": {
+        "both": 0,
+        "combined_only": 0,
+        "neither": 0,
+        "original_only": 0
+      },
+      "by_q_lt_005": 0,
+      "direction_patterns": {},
+      "raw_p_lt_005": 0,
+      "syndromes": 0,
+      "tests": 0
+    }
+  },
+  "references": 889,
+  "sensitivity": {
+    "all": {
+      "bh_overlap": {
+        "both": 719,
+        "combined_only": 126,
+        "neither": 7023,
+        "original_only": 172
+      },
+      "bh_q_lt_005": 845,
+      "by_overlap": {
+        "both": 163,
+        "combined_only": 66,
+        "neither": 7748,
+        "original_only": 63
+      },
+      "by_q_lt_005": 229,
+      "direction_patterns": {
+        "all_negative": 356,
+        "all_positive": 416,
+        "mixed_signs": 428,
+        "single_group": 6840
+      },
+      "raw_p_lt_005": 2169,
+      "syndromes": 67,
+      "tests": 8040
+    },
+    "multi_group": {
+      "bh_overlap": {
+        "both": 216,
+        "combined_only": 97,
+        "neither": 798,
+        "original_only": 89
+      },
+      "bh_q_lt_005": 313,
+      "by_overlap": {
+        "both": 86,
+        "combined_only": 63,
+        "neither": 1033,
+        "original_only": 18
+      },
+      "by_q_lt_005": 149,
+      "direction_patterns": {
+        "all_negative": 356,
+        "all_positive": 416,
+        "mixed_signs": 428
+      },
+      "raw_p_lt_005": 512,
+      "syndromes": 10,
+      "tests": 1200
+    },
+    "single_group": {
+      "bh_overlap": {
+        "both": 503,
+        "combined_only": 29,
+        "neither": 6225,
+        "original_only": 83
+      },
+      "bh_q_lt_005": 532,
+      "by_overlap": {
+        "both": 77,
+        "combined_only": 3,
+        "neither": 6715,
+        "original_only": 45
+      },
+      "by_q_lt_005": 80,
+      "direction_patterns": {
+        "single_group": 6840
+      },
+      "raw_p_lt_005": 1657,
+      "syndromes": 57,
+      "tests": 6840
+    },
+    "unsupported": {
+      "bh_overlap": {
+        "both": 0,
+        "combined_only": 0,
+        "neither": 0,
+        "original_only": 0
+      },
+      "bh_q_lt_005": 0,
+      "by_overlap": {
+        "both": 0,
+        "combined_only": 0,
+        "neither": 0,
+        "original_only": 0
+      },
+      "by_q_lt_005": 0,
+      "direction_patterns": {},
+      "raw_p_lt_005": 0,
+      "syndromes": 0,
+      "tests": 0
+    }
+  },
+  "sensitivity_age_resolution": "One common broad age band (3\u20139); no finer age adjustment",
+  "syndromes": 67
+}
