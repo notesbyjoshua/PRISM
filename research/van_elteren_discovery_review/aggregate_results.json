@@ -1,0 +1,102 @@
+{
+  "baseline": "PRISM_RACE_STRATIFIED_20261115",
+  "candidate_counts": {
+    "consistent_direction": 95,
+    "potentially_undocumented_after_targeted_review": 0,
+    "primary_by": 4,
+    "sex_bh": 89,
+    "sex_by": 4,
+    "shortlisted": 3
+  },
+  "clinical_class_counts": {
+    "Broader or indirectly documented": 31,
+    "Quantitative extension of a known phenotype": 4,
+    "Uncertain": 60
+  },
+  "clinical_scope": "Frozen HPO/Orphadata annotations and previously targeted narrative sources; no literature-wide absence claim",
+  "combined_global_bh_threshold": 0.005970149253731343,
+  "combined_only_multi_group": 95,
+  "combined_only_single_group": 53,
+  "combined_p_below_original_global_bh_threshold": 88,
+  "combined_p_below_original_min_group_p": 95,
+  "combined_tests": 8040,
+  "conditional_permutations_per_shortlisted_candidate": 100000,
+  "criterion_intersections": [
+    {
+      "clinical_class": "Broader or indirectly documented",
+      "count": 1,
+      "direction_consistent": true,
+      "primary_by": false,
+      "sex_bh": false,
+      "sex_by": false
+    },
+    {
+      "clinical_class": "Uncertain",
+      "count": 5,
+      "direction_consistent": true,
+      "primary_by": false,
+      "sex_bh": false,
+      "sex_by": false
+    },
+    {
+      "clinical_class": "Broader or indirectly documented",
+      "count": 26,
+      "direction_consistent": true,
+      "primary_by": false,
+      "sex_bh": true,
+      "sex_by": false
+    },
+    {
+      "clinical_class": "Quantitative extension of a known phenotype",
+      "count": 3,
+      "direction_consistent": true,
+      "primary_by": false,
+      "sex_bh": true,
+      "sex_by": false
+    },
+    {
+      "clinical_class": "Uncertain",
+      "count": 55,
+      "direction_consistent": true,
+      "primary_by": false,
+      "sex_bh": true,
+      "sex_by": false
+    },
+    {
+      "clinical_class": "Quantitative extension of a known phenotype",
+      "count": 1,
+      "direction_consistent": true,
+      "primary_by": false,
+      "sex_bh": true,
+      "sex_by": true
+    },
+    {
+      "clinical_class": "Broader or indirectly documented",
+      "count": 1,
+      "direction_consistent": true,
+      "primary_by": true,
+      "sex_bh": true,
+      "sex_by": false
+    },
+    {
+      "clinical_class": "Broader or indirectly documented",
+      "count": 3,
+      "direction_consistent": true,
+      "primary_by": true,
+      "sex_bh": true,
+      "sex_by": true
+    }
+  ],
+  "distinct_reference_samples": 30,
+  "original_global_bh_threshold": 0.005114583333333334,
+  "original_unique_bh": 891,
+  "overlap": {
+    "both": 812,
+    "combined_only": 148,
+    "original_only": 79
+  },
+  "primary_bh": 960,
+  "primary_by": 299,
+  "reference_draws": 30,
+  "seed": 20261206
+}
