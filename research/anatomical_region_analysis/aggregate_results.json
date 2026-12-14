@@ -1,0 +1,279 @@
+{
+  "baseline": "PRISM_RACE_STRATIFIED_20261115",
+  "coverage": {
+    "primary": {
+      "case_observations": 736,
+      "contributing_strata": 80
+    },
+    "sex": {
+      "case_observations": 731,
+      "contributing_strata": 156
+    }
+  },
+  "diagnostic_syndrome_designs": 47,
+  "eligible_demographic_cells": 80,
+  "extra_permutations_per_flagged_syndrome": 500000,
+  "families": {
+    "primary_max_abs": {
+      "all": {
+        "bh": 234,
+        "by": 130,
+        "supported": 469,
+        "syndromes_bh": 60,
+        "syndromes_by": 42,
+        "tests": 469
+      },
+      "multi": {
+        "bh": 58,
+        "by": 45,
+        "supported": 70,
+        "syndromes_bh": 10,
+        "syndromes_by": 10,
+        "tests": 70
+      },
+      "single": {
+        "bh": 176,
+        "by": 85,
+        "supported": 399,
+        "syndromes_bh": 50,
+        "syndromes_by": 32,
+        "tests": 399
+      }
+    },
+    "primary_mean_square": {
+      "all": {
+        "bh": 234,
+        "by": 118,
+        "supported": 469,
+        "syndromes_bh": 63,
+        "syndromes_by": 42,
+        "tests": 469
+      },
+      "multi": {
+        "bh": 54,
+        "by": 38,
+        "supported": 70,
+        "syndromes_bh": 10,
+        "syndromes_by": 9,
+        "tests": 70
+      },
+      "single": {
+        "bh": 180,
+        "by": 80,
+        "supported": 399,
+        "syndromes_bh": 53,
+        "syndromes_by": 33,
+        "tests": 399
+      }
+    },
+    "sex_max_abs": {
+      "all": {
+        "bh": 229,
+        "by": 130,
+        "supported": 469,
+        "syndromes_bh": 60,
+        "syndromes_by": 43,
+        "tests": 469
+      },
+      "multi": {
+        "bh": 56,
+        "by": 44,
+        "supported": 70,
+        "syndromes_bh": 10,
+        "syndromes_by": 10,
+        "tests": 70
+      },
+      "single": {
+        "bh": 173,
+        "by": 86,
+        "supported": 399,
+        "syndromes_bh": 50,
+        "syndromes_by": 33,
+        "tests": 399
+      }
+    },
+    "sex_mean_square": {
+      "all": {
+        "bh": 231,
+        "by": 115,
+        "supported": 469,
+        "syndromes_bh": 62,
+        "syndromes_by": 41,
+        "tests": 469
+      },
+      "multi": {
+        "bh": 55,
+        "by": 39,
+        "supported": 70,
+        "syndromes_bh": 10,
+        "syndromes_by": 9,
+        "tests": 70
+      },
+      "single": {
+        "bh": 176,
+        "by": 76,
+        "supported": 399,
+        "syndromes_bh": 52,
+        "syndromes_by": 32,
+        "tests": 399
+      }
+    }
+  },
+  "fixed_permutations_per_syndrome": 100000,
+  "monte_carlo": {
+    "primary_max_abs": {
+      "bh": {
+        "diagnostic_decision_changes": 0,
+        "diagnostic_envelope_crossings": 2,
+        "pointwise_envelope_crossings": 4
+      },
+      "by": {
+        "diagnostic_decision_changes": 2,
+        "diagnostic_envelope_crossings": 0,
+        "pointwise_envelope_crossings": 3
+      }
+    },
+    "primary_mean_square": {
+      "bh": {
+        "diagnostic_decision_changes": 2,
+        "diagnostic_envelope_crossings": 5,
+        "pointwise_envelope_crossings": 6
+      },
+      "by": {
+        "diagnostic_decision_changes": 1,
+        "diagnostic_envelope_crossings": 7,
+        "pointwise_envelope_crossings": 15
+      }
+    },
+    "sex_max_abs": {
+      "bh": {
+        "diagnostic_decision_changes": 2,
+        "diagnostic_envelope_crossings": 3,
+        "pointwise_envelope_crossings": 4
+      },
+      "by": {
+        "diagnostic_decision_changes": 0,
+        "diagnostic_envelope_crossings": 2,
+        "pointwise_envelope_crossings": 5
+      }
+    },
+    "sex_mean_square": {
+      "bh": {
+        "diagnostic_decision_changes": 1,
+        "diagnostic_envelope_crossings": 1,
+        "pointwise_envelope_crossings": 4
+      },
+      "by": {
+        "diagnostic_decision_changes": 1,
+        "diagnostic_envelope_crossings": 4,
+        "pointwise_envelope_crossings": 13
+      }
+    }
+  },
+  "patients": 736,
+  "primary_bh_regions_with_one_feature_over_half": 11,
+  "primary_counts_by_region": {
+    "Cheeks and midface": {
+      "bh": 18,
+      "by": 4,
+      "eligible": 67
+    },
+    "Chin and jaw": {
+      "bh": 51,
+      "by": 32,
+      "eligible": 67
+    },
+    "Eyebrows": {
+      "bh": 42,
+      "by": 23,
+      "eligible": 67
+    },
+    "Eyes and gaze": {
+      "bh": 24,
+      "by": 8,
+      "eligible": 67
+    },
+    "Face and forehead": {
+      "bh": 44,
+      "by": 26,
+      "eligible": 67
+    },
+    "Mouth and philtrum": {
+      "bh": 27,
+      "by": 10,
+      "eligible": 67
+    },
+    "Nose": {
+      "bh": 28,
+      "by": 15,
+      "eligible": 67
+    }
+  },
+  "primary_mean_vs_max": {
+    "bh": {
+      "both": 198,
+      "left_only": 36,
+      "neither": 199,
+      "right_only": 36
+    },
+    "by": {
+      "both": 93,
+      "left_only": 25,
+      "neither": 314,
+      "right_only": 37
+    }
+  },
+  "primary_region_vs_any_feature": {
+    "bh": {
+      "both": 217,
+      "left_only": 17,
+      "neither": 172,
+      "right_only": 63
+    },
+    "by": {
+      "both": 87,
+      "left_only": 31,
+      "neither": 318,
+      "right_only": 33
+    }
+  },
+  "primary_vs_sex": {
+    "bh": {
+      "both": 228,
+      "left_only": 6,
+      "neither": 232,
+      "right_only": 3
+    },
+    "by": {
+      "both": 111,
+      "left_only": 7,
+      "neither": 347,
+      "right_only": 4
+    }
+  },
+  "references": 889,
+  "region_feature_counts": {
+    "Cheeks and midface": 8,
+    "Chin and jaw": 5,
+    "Eyebrows": 20,
+    "Eyes and gaze": 45,
+    "Face and forehead": 10,
+    "Mouth and philtrum": 15,
+    "Nose": 17
+  },
+  "sex_mean_vs_max": {
+    "bh": {
+      "both": 193,
+      "left_only": 38,
+      "neither": 202,
+      "right_only": 36
+    },
+    "by": {
+      "both": 93,
+      "left_only": 22,
+      "neither": 317,
+      "right_only": 37
+    }
+  },
+  "syndromes": 67
+}
