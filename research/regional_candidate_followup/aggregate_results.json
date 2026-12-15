@@ -1,0 +1,159 @@
+{
+  "baseline": "PRISM_RACE_STRATIFIED_20261115",
+  "diagnostic_draws": 3000000,
+  "fixed_draws": 1000000,
+  "locked_region_bh_by": {
+    "primary": [
+      234,
+      118
+    ],
+    "sex": [
+      231,
+      115
+    ]
+  },
+  "normalization": {
+    "primary": {
+      "midface_width": {
+        "bh": 6,
+        "by": 6,
+        "sign_matches_original": 6,
+        "tested": 6
+      },
+      "mouth_width": {
+        "bh": 3,
+        "by": 3,
+        "sign_matches_original": 5,
+        "tested": 6
+      },
+      "original_bizygomatic": {
+        "bh": 6,
+        "by": 6,
+        "sign_matches_original": 6,
+        "tested": 6
+      }
+    },
+    "sex": {
+      "midface_width": {
+        "bh": 6,
+        "by": 6,
+        "sign_matches_original": 6,
+        "tested": 6
+      },
+      "mouth_width": {
+        "bh": 3,
+        "by": 3,
+        "sign_matches_original": 5,
+        "tested": 6
+      },
+      "original_bizygomatic": {
+        "bh": 6,
+        "by": 6,
+        "sign_matches_original": 6,
+        "tested": 6
+      }
+    }
+  },
+  "raw_component_analysis": "unavailable",
+  "regional": {
+    "primary": {
+      "full": {
+        "bh_469": 6,
+        "bh_six": 6,
+        "borderline_bh_469": 0,
+        "borderline_bh_six": 0,
+        "borderline_by_469": 0,
+        "borderline_by_six": 0,
+        "by_469": 5,
+        "by_six": 6,
+        "planned": 6,
+        "supported": 6
+      },
+      "related_out": {
+        "bh_469": 4,
+        "bh_six": 5,
+        "borderline_bh_469": 0,
+        "borderline_bh_six": 0,
+        "borderline_by_469": 0,
+        "borderline_by_six": 0,
+        "by_469": 3,
+        "by_six": 4,
+        "planned": 6,
+        "supported": 5
+      },
+      "single_out": {
+        "bh_469": 6,
+        "bh_six": 6,
+        "borderline_bh_469": 0,
+        "borderline_bh_six": 0,
+        "borderline_by_469": 0,
+        "borderline_by_six": 0,
+        "by_469": 3,
+        "by_six": 6,
+        "planned": 6,
+        "supported": 6
+      }
+    },
+    "sex": {
+      "full": {
+        "bh_469": 6,
+        "bh_six": 6,
+        "borderline_bh_469": 0,
+        "borderline_bh_six": 0,
+        "borderline_by_469": 0,
+        "borderline_by_six": 0,
+        "by_469": 5,
+        "by_six": 6,
+        "planned": 6,
+        "supported": 6
+      },
+      "related_out": {
+        "bh_469": 5,
+        "bh_six": 5,
+        "borderline_bh_469": 0,
+        "borderline_bh_six": 0,
+        "borderline_by_469": 0,
+        "borderline_by_six": 0,
+        "by_469": 3,
+        "by_six": 4,
+        "planned": 6,
+        "supported": 5
+      },
+      "single_out": {
+        "bh_469": 6,
+        "bh_six": 6,
+        "borderline_bh_469": 0,
+        "borderline_bh_six": 0,
+        "borderline_by_469": 0,
+        "borderline_by_six": 0,
+        "by_469": 3,
+        "by_six": 6,
+        "planned": 6,
+        "supported": 6
+      }
+    }
+  },
+  "targets": 6,
+  "whole_replacement_families": {
+    "primary": {
+      "related_out": {
+        "bh": 232,
+        "by": 114
+      },
+      "single_out": {
+        "bh": 234,
+        "by": 114
+      }
+    },
+    "sex": {
+      "related_out": {
+        "bh": 230,
+        "by": 112
+      },
+      "single_out": {
+        "bh": 231,
+        "by": 112
+      }
+    }
+  }
+}
